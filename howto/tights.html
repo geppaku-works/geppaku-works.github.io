@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VRoid Studio でタイツを透けさせる方法（デニール別の不透明度つき） — 月白工房</title>
+<meta name="description" content="VRoid Studio のレッグウェアに透過 PNG を読み込んで、20・40・80デニールの透けるタイツにする手順。自分で描くときの不透明度の目安も載せています。">
+<link rel="canonical" href="https://geppaku-works.github.io/howto/tights.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="月白工房">
+<meta property="og:title" content="VRoid Studio でタイツを透けさせる方法（デニール別の不透明度つき）">
+<meta property="og:description" content="VRoid Studio のレッグウェアに透過 PNG を読み込んで、20・40・80デニールの透けるタイツにする手順。自分で描くときの不透明度の目安も載せています。">
+<meta property="og:url" content="https://geppaku-works.github.io/howto/tights.html">
+<meta property="og:image" content="https://geppaku-works.github.io/img/tights_compare.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "VRoid Studio でタイツを透けさせる方法（デニール別の不透明度つき）", "description": "VRoid Studio のレッグウェアに透過 PNG を読み込んで、20・40・80デニールの透けるタイツにする手順。自分で描くときの不透明度の目安も載せています。", "datePublished": "2026-12-26", "inLanguage": "ja", "mainEntityOfPage": "https://geppaku-works.github.io/howto/tights.html", "author": {"@type": "Organization", "name": "月白工房", "url": "https://geppaku-works.github.io/"}}</script>
+<style>
+:root{--bg:#f7f6f2;--fg:#23232a;--sub:#6b6b75;--card:#fff;--line:#e4e2dc;--acc:#4a5a8a}
+@media (prefers-color-scheme:dark){:root{--bg:#16171c;--fg:#ecebe6;--sub:#a3a3ad;--card:#1f2027;--line:#30313a;--acc:#9fb0e6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 24px}h1{margin:0;font-size:2rem;letter-spacing:.08em}header p{color:var(--sub);margin:.5em 0 0}
+h2{font-size:1.2rem;margin:40px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card img{width:100%;height:auto;border-radius:6px;margin-bottom:10px;display:block}
+figure{margin:0 0 18px}figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}figcaption{color:var(--sub);font-size:.85rem;margin-top:4px}
+.card h3{margin:0 0 4px;font-size:1rem}.card p{margin:0 0 10px;color:var(--sub);font-size:.9rem}
+.card a{color:var(--acc);font-weight:600;text-decoration:none;margin-right:14px;font-size:.9rem}.card a:hover{text-decoration:underline}
+ol li{margin:.3em 0}footer{color:var(--sub);font-size:.85rem;padding:40px 0}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+</style>
+<style>.wrap{max-width:760px}h1{font-size:1.5rem;letter-spacing:.02em;line-height:1.5}h2{font-size:1.15rem}a{color:var(--acc)}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}li{margin:.5em 0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}</style>
+</head>
+<body>
+<div class="wrap">
+<header><p style="margin:0"><a href="../index.html">月白工房</a> ／ 使い方</p>
+<h1>VRoid Studio でタイツを透けさせる方法（デニール別の不透明度つき）</h1></header>
+<figure><img src="../img/tights_compare.jpg" alt="同じモデルで素足・網タイツ・20デニール・ボーダーを比べた画像"><figcaption>左から 素足／網タイツ／20デニール／ボーダー。モデルは同じで、違うのはテクスチャ1枚だけです。</figcaption></figure>
+<p><b>結論: 色を半透明で塗った PNG を「衣装 → レッグウェア」に読み込むと、下の肌が透けます。</b>描画モードを変える必要はありません。濃さは PNG の不透明度で決まります。</p>
+<h2>手順</h2><ol>
+<li>タイツの PNG を用意します（2048×2048・背景は透明）。</li>
+<li>VRoid Studio で「衣装 → レッグウェア」を開きます。無ければ新規作成します。</li>
+<li>テクスチャ編集で「インポート」を押し、PNG を読み込みます。</li>
+<li>別の色や柄にするときは、別の PNG をインポートし直します。</li></ol>
+<h2>自分で描くときの不透明度の目安</h2>
+<p>月白工房のタイツ（黒）の画像を測った、塗った部分の不透明度です。</p>
+<table><tr><th>見た目</th><th>全体の濃さ（中央値）</th><th>濃い所（上位5%）</th></tr>
+<tr><td>20デニール</td><td>約28%</td><td>約58%</td></tr>
+<tr><td>40デニール</td><td>約43%</td><td>約68%</td></tr>
+<tr><td>80デニール</td><td>約68%</td><td>約80%</td></tr></table>
+<p>全体を同じ濃さで塗るより、脚の左右の縁を濃くするほうが、薄い布らしく見えます。黒は真っ黒ではなく、少し明るい黒（RGB 30・30・31）を使っています。</p>
+<h2>うまくいかないとき</h2><ul>
+<li><b>透けない</b>: PNG の背景や塗りが不透明になっていないか確かめます。JPG は透明を保存できません。</li>
+<li><b>柄の位置が合わない</b>: レッグウェアの画像は体の肌と同じ展開図（UV）に合わせます。ほかの衣装用の画像では位置がずれます。</li></ul>
+<h2>すぐ試せる素材</h2><div class="note"><p style="margin-top:0">網・ボーダー・透け20／40／80デニールなど10柄のタイツ・ニーハイ・靴下です。無料版には4枚入っています。</p><p style="margin-bottom:0"><a href="https://geppaku-works.booth.pm/items/9437988?utm_source=site&utm_medium=referral&utm_content=howto_tights"><b>無料版をダウンロード</b></a>　／　<a href="https://geppaku-works.booth.pm/items/9437957?utm_source=site&utm_medium=referral&utm_content=howto_tights">有料版を見る</a></p></div>
+<h2>確かめた環境</h2>
+<p>手順は VRoid Studio 2.3.0（Windows）の画面で確かめました。項目の名前はバージョンで変わることがあります。</p>
+<h2>ほかの使い方</h2><ul><li><a href="skin.html">VRoid Studio で肌にタトゥーや柄を重ねる方法（元の肌を消さない手順）</a></li><li><a href="hair.html">VRoid Studio の髪に天使の輪のつやを入れる方法（ベースとハイライト）</a></li></ul>
+<footer>© 月白工房 / Geppaku Works — VRoid は pixiv Inc. の商標です。このページは個人制作の解説で、ピクシブ株式会社とは関係ありません。文章の作成にAIを使っています。</footer>
+</div>
+</body>
+</html>

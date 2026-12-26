@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VRoid Studio の髪に天使の輪のつやを入れる方法（ベースとハイライト） — 月白工房</title>
+<meta name="description" content="VRoid Studio の手描きヘアーに、ベースとハイライトの2枚のテクスチャを読み込んで、天使の輪のあるつや髪にする手順。輪が二重になるときの直し方も。">
+<link rel="canonical" href="https://geppaku-works.github.io/howto/hair.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="月白工房">
+<meta property="og:title" content="VRoid Studio の髪に天使の輪のつやを入れる方法（ベースとハイライト）">
+<meta property="og:description" content="VRoid Studio の手描きヘアーに、ベースとハイライトの2枚のテクスチャを読み込んで、天使の輪のあるつや髪にする手順。輪が二重になるときの直し方も。">
+<meta property="og:url" content="https://geppaku-works.github.io/howto/hair.html">
+<meta property="og:image" content="https://geppaku-works.github.io/img/howto_hair.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "VRoid Studio の髪に天使の輪のつやを入れる方法（ベースとハイライト）", "description": "VRoid Studio の手描きヘアーに、ベースとハイライトの2枚のテクスチャを読み込んで、天使の輪のあるつや髪にする手順。輪が二重になるときの直し方も。", "datePublished": "2026-12-26", "inLanguage": "ja", "mainEntityOfPage": "https://geppaku-works.github.io/howto/hair.html", "author": {"@type": "Organization", "name": "月白工房", "url": "https://geppaku-works.github.io/"}}</script>
+<style>
+:root{--bg:#f7f6f2;--fg:#23232a;--sub:#6b6b75;--card:#fff;--line:#e4e2dc;--acc:#4a5a8a}
+@media (prefers-color-scheme:dark){:root{--bg:#16171c;--fg:#ecebe6;--sub:#a3a3ad;--card:#1f2027;--line:#30313a;--acc:#9fb0e6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 24px}h1{margin:0;font-size:2rem;letter-spacing:.08em}header p{color:var(--sub);margin:.5em 0 0}
+h2{font-size:1.2rem;margin:40px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card img{width:100%;height:auto;border-radius:6px;margin-bottom:10px;display:block}
+figure{margin:0 0 18px}figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}figcaption{color:var(--sub);font-size:.85rem;margin-top:4px}
+.card h3{margin:0 0 4px;font-size:1rem}.card p{margin:0 0 10px;color:var(--sub);font-size:.9rem}
+.card a{color:var(--acc);font-weight:600;text-decoration:none;margin-right:14px;font-size:.9rem}.card a:hover{text-decoration:underline}
+ol li{margin:.3em 0}footer{color:var(--sub);font-size:.85rem;padding:40px 0}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+</style>
+<style>.wrap{max-width:760px}h1{font-size:1.5rem;letter-spacing:.02em;line-height:1.5}h2{font-size:1.15rem}a{color:var(--acc)}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}li{margin:.5em 0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}</style>
+</head>
+<body>
+<div class="wrap">
+<header><p style="margin:0"><a href="../index.html">月白工房</a> ／ 使い方</p>
+<h1>VRoid Studio の髪に天使の輪のつやを入れる方法（ベースとハイライト）</h1></header>
+<figure><img src="../img/howto_hair.jpg" alt="同じ髪型で、青一色・金からピンク・黒から赤の3種類のつや髪を比べた画像"><figcaption>同じ髪型で、テクスチャだけを替えた例（VRoid Studio 2.3.0 の画面）。</figcaption></figure>
+<p><b>結論: 髪のテクスチャは「ベース」と「ハイライト」に分かれています。髪の色はベースに、光の輪はハイライトに入れます。</b></p>
+<h2>手順</h2><ol>
+<li>「髪型」タブで「髪型を編集」を開き、手描きヘアーを選びます。</li>
+<li>右の Material（マテリアル）を開いてから、「テクスチャを編集」を押します。</li>
+<li>ベースのレイヤーに、髪の色の画像を読み込みます。</li>
+<li>ハイライトのレイヤーに、輪の画像を読み込みます。</li>
+<li>前髪・横髪・後ろ髪が別のマテリアルなら、それぞれに同じ2枚を入れます。</li></ol>
+<p>画像の比率は縦長の 1:2 です（月白工房の素材は 512×1024）。上が根元、下が毛先になります。インナーカラー風にするなら、ベースの下のほうの色を変えます。</p>
+<h2>うまくいかないとき</h2><ul>
+<li><b>輪が二重に見える</b>: 最初から入っているハイライトの画像にも輪があります。元のレイヤーを目のアイコンで非表示にします。</li>
+<li><b>輪の高さが束ごとに揃わない</b>: 画像は束の長さに合わせて伸び縮みするので、長さの違う束では輪の高さも変わります。</li>
+<li><b>「ベースヘアー」を変えても変わらない</b>: ベースヘアーは頭皮側の部分なので、髪に隠れてほとんど見えません。</li></ul>
+<h2>すぐ試せる素材</h2><div class="note"><p style="margin-top:0">単色10色・インナーカラー6組・グラデーション10組のつや髪です。無料版には黒が1色入っています。</p><p style="margin-bottom:0"><a href="https://geppaku-works.booth.pm/items/9445515?utm_source=site&utm_medium=referral&utm_content=howto_hair"><b>無料版をダウンロード</b></a>　／　<a href="https://geppaku-works.booth.pm/items/9445500?utm_source=site&utm_medium=referral&utm_content=howto_hair">有料版を見る</a></p></div>
+<h2>確かめた環境</h2>
+<p>手順は VRoid Studio 2.3.0（Windows）の画面で確かめました。項目の名前はバージョンで変わることがあります。</p>
+<h2>ほかの使い方</h2><ul><li><a href="tights.html">VRoid Studio でタイツを透けさせる方法（デニール別の不透明度つき）</a></li><li><a href="skin.html">VRoid Studio で肌にタトゥーや柄を重ねる方法（元の肌を消さない手順）</a></li></ul>
+<footer>© 月白工房 / Geppaku Works — VRoid は pixiv Inc. の商標です。このページは個人制作の解説で、ピクシブ株式会社とは関係ありません。文章の作成にAIを使っています。</footer>
+</div>
+</body>
+</html>
