@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to add a tattoo to a VRoid Studio model (without erasing the skin) | Geppaku Works</title>
+<meta name="description" content="Add a tattoo, freckles or scars to a VRoid Studio model by loading a transparent PNG as a new layer on the body skin. The original skin stays untouched.">
+<link rel="canonical" href="https://geppaku-works.github.io/en/howto/skin.html">
+<link rel="alternate" hreflang="ja" href="https://geppaku-works.github.io/howto/skin.html">
+<link rel="alternate" hreflang="en" href="https://geppaku-works.github.io/en/howto/skin.html">
+<link rel="alternate" hreflang="x-default" href="https://geppaku-works.github.io/en/howto/skin.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Geppaku Works">
+<meta property="og:title" content="How to add a tattoo to a VRoid Studio model (without erasing the skin)">
+<meta property="og:description" content="Add a tattoo, freckles or scars to a VRoid Studio model by loading a transparent PNG as a new layer on the body skin. The original skin stays untouched.">
+<meta property="og:url" content="https://geppaku-works.github.io/en/howto/skin.html">
+<meta property="og:image" content="https://geppaku-works.github.io/img/howto_tattoo_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to add a tattoo to a VRoid Studio model (without erasing the skin)", "description": "Add a tattoo, freckles or scars to a VRoid Studio model by loading a transparent PNG as a new layer on the body skin. The original skin stays untouched.", "inLanguage": "en", "mainEntityOfPage": "https://geppaku-works.github.io/en/howto/skin.html", "author": {"@type": "Organization", "name": "Geppaku Works", "url": "https://geppaku-works.github.io/"}, "datePublished": "2026-12-29"}</script>
+<style>
+:root{--bg:#f7f6f2;--fg:#23232a;--sub:#6b6b75;--card:#fff;--line:#e4e2dc;--acc:#4a5a8a}
+@media (prefers-color-scheme:dark){:root{--bg:#16171c;--fg:#ecebe6;--sub:#a3a3ad;--card:#1f2027;--line:#30313a;--acc:#9fb0e6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 24px}h1{margin:0;font-size:2rem;letter-spacing:.08em}header p{color:var(--sub);margin:.5em 0 0}
+h2{font-size:1.2rem;margin:40px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card img{width:100%;height:auto;border-radius:6px;margin-bottom:10px;display:block}
+figure{margin:0 0 18px}figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}figcaption{color:var(--sub);font-size:.85rem;margin-top:4px}
+.card h3{margin:0 0 4px;font-size:1rem}.card p{margin:0 0 10px;color:var(--sub);font-size:.9rem}
+.card a{color:var(--acc);font-weight:600;text-decoration:none;margin-right:14px;font-size:.9rem}.card a:hover{text-decoration:underline}
+ol li{margin:.3em 0}footer{color:var(--sub);font-size:.85rem;padding:40px 0}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+</style>
+<style>.wrap{max-width:760px}h1{font-size:1.5rem;letter-spacing:.02em;line-height:1.5}h2{font-size:1.15rem}a{color:var(--acc)}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}li{margin:.5em 0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}</style>
+</head>
+<body>
+<div class="wrap">
+<header><p style="margin:0"><a href="../index.html">Geppaku Works</a> / How to / <a href="../../howto/skin.html" lang="ja" hreflang="ja">日本語</a></p>
+<h1>How to add a tattoo to a VRoid Studio model (without erasing the skin)</h1></header>
+<figure><img src="../../img/howto_tattoo_en.jpg" alt="A VRoid model wrist before and after adding a tattoo band"><figcaption>One band design layered on the wrist. The skin color is unchanged.</figcaption></figure>
+<p><b>Short answer: open <b>Body</b> → <b>Whole Body</b> → <b>Edit Texture</b> and load a transparent PNG as a new layer on the skin.</b> The original skin layer stays, so you can undo it at any time.</p>
+<h2>Steps</h2><ol>
+<li>Open the <b>Body</b> tab and select <b>Whole Body</b> on the left.</li>
+<li>Click <b>Edit Texture</b> on the right.</li>
+<li>In the list on the left, find <b>Skin</b> → <b>Texture</b> → <b>Layers</b>.</li>
+<li>Click the <b>picture icon</b> to the right of the <b>Layers</b> heading and choose your PNG. The file window is titled “Load Image as new layer”.</li>
+<li>If the image is already aligned to the body (2048×2048), do not scale or move it.</li></ol>
+<h2>Common problems</h2><ul>
+<li><b>Nothing was loaded:</b> the “+” icon only adds an empty layer. Use the picture icon next to it.</li>
+<li><b>You want to hide it for a while:</b> click the eye icon of the layer.</li>
+<li><b>You cannot see a design on the torso:</b> check that clothes or underwear are not covering it. Hair can also hide the back of the neck.</li>
+<li><b>You are drawing a back tattoo yourself:</b> the center of the back is split between the left and right edges of the UV layout. Draw half of the design at each edge, or the two sides will not meet.</li></ul>
+<p>The same steps work for scars, freckles, tan lines, scales and any other transparent PNG made for the body skin.</p>
+<h2>Textures to try</h2><div class="note"><p style="margin-top:0">31 tattoo designs, including butterflies, wings and chain bands. The free version has 4 images: a butterfly and an upper-arm chain, each in black and red.</p><p style="margin-bottom:0"><a href="https://geppaku-works.booth.pm/items/9445589?utm_source=site&utm_medium=referral&utm_content=en_howto_skin"><b>Download the free version</b></a> / <a href="https://geppaku-works.booth.pm/items/9445575?utm_source=site&utm_medium=referral&utm_content=en_howto_skin">See the paid full version</a> (on BOOTH)</p></div>
+<h2>Tested with</h2>
+<p>The steps were checked in VRoid Studio 2.3.0 for Windows, and the English menu names in 2.18.1. Names may differ in other versions.</p>
+<h2>More how-to pages</h2><ul><li><a href="tights.html">How to make sheer tights in VRoid Studio (with opacity values by denier)</a></li><li><a href="hair.html">How to add an angel ring highlight to VRoid Studio hair (base and highlight textures)</a></li></ul>
+<footer>© 月白工房 / Geppaku Works. VRoid is a trademark of pixiv Inc. This is an independent site and is not affiliated with pixiv. The text on this page was written with AI assistance.</footer>
+</div>
+</body>
+</html>
