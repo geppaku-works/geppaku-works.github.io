@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VRoid Studio で服から肌が貫通するときの対策（肌マスクの使い方） — 月白工房</title>
+<meta name="description" content="VRoid Studio で服から肌が突き抜けるときに、肌マスクで隠れた肌を消す手順。スカートやコートの重ね着など、肌マスクでは直らない服どうしの貫通の対策も。">
+<link rel="canonical" href="https://geppaku-works.github.io/howto/skinmask.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="月白工房">
+<meta property="og:title" content="VRoid Studio で服から肌が貫通するときの対策（肌マスクの使い方）">
+<meta property="og:description" content="VRoid Studio で服から肌が突き抜けるときに、肌マスクで隠れた肌を消す手順。スカートやコートの重ね着など、肌マスクでは直らない服どうしの貫通の対策も。">
+<meta property="og:url" content="https://geppaku-works.github.io/howto/skinmask.html">
+<meta property="og:image" content="https://geppaku-works.github.io/img/skin_result_mask.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "VRoid Studio で服から肌が貫通するときの対策（肌マスクの使い方）", "description": "VRoid Studio で服から肌が突き抜けるときに、肌マスクで隠れた肌を消す手順。スカートやコートの重ね着など、肌マスクでは直らない服どうしの貫通の対策も。", "datePublished": "2026-12-29", "inLanguage": "ja", "mainEntityOfPage": "https://geppaku-works.github.io/howto/skinmask.html", "author": {"@type": "Organization", "name": "月白工房", "url": "https://geppaku-works.github.io/"}}</script>
+<style>
+:root{--bg:#f7f6f2;--fg:#23232a;--sub:#6b6b75;--card:#fff;--line:#e4e2dc;--acc:#4a5a8a}
+@media (prefers-color-scheme:dark){:root{--bg:#16171c;--fg:#ecebe6;--sub:#a3a3ad;--card:#1f2027;--line:#30313a;--acc:#9fb0e6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 24px}h1{margin:0;font-size:2rem;letter-spacing:.08em}header p{color:var(--sub);margin:.5em 0 0}
+h2{font-size:1.2rem;margin:40px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card img{width:100%;height:auto;border-radius:6px;margin-bottom:10px;display:block}
+figure{margin:0 0 18px}figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}figcaption{color:var(--sub);font-size:.85rem;margin-top:4px}
+.card h3{margin:0 0 4px;font-size:1rem}.card p{margin:0 0 10px;color:var(--sub);font-size:.9rem}
+.card a{color:var(--acc);font-weight:600;text-decoration:none;margin-right:14px;font-size:.9rem}.card a:hover{text-decoration:underline}
+ol li{margin:.3em 0}footer{color:var(--sub);font-size:.85rem;padding:40px 0}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+</style><style>.wrap{max-width:760px}h1{font-size:1.5rem;letter-spacing:.02em;line-height:1.5}h2{font-size:1.15rem}a{color:var(--acc)}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}li{margin:.5em 0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}</style>
+</head>
+<body>
+<div class="wrap">
+<header><p style="margin:0"><a href="../index.html">月白工房</a> ／ 使い方</p>
+<h1>VRoid Studio で服から肌が貫通するときの対策（肌マスクの使い方）</h1></header>
+<figure><img src="../img/skin_result_mask.jpg" alt="服の肩から肌が出た状態と、肌マスクで隠れる肌を消した状態の比較"><figcaption>左: 服の肩から肌が出た例。右: 同じ服で、肌マスクで隠れる肌を消した状態（VRoid Studio 2.3.0 の画面）。</figcaption></figure>
+<p><b>結論: 服から出ているのが肌なら、その衣装の「肌マスク」で隠れる部分の肌を消します。出ているのが下に着た服なら、肌マスクでは直りません。服の形を調整します。</b></p>
+<h2>まず、何が貫通しているかを見る</h2>
+<table><tr><th>服から出ているもの</th><th>直し方</th></tr><tr><td>肌（腕・肩・お腹・脚）</td><td>肌マスクで消す</td></tr><tr><td>下に着た服（コートの下のスカートなど）</td><td>下の服を外すか、服の形を変える</td></tr></table>
+<h2>肌マスクの使い方</h2><ol>
+<li>「衣装」のタブで、肌が出ている衣装（トップスなど）を選びます。</li>
+<li>「テクスチャを編集」を開き、左上の「肌マスク」のタブに切り替えます。<figure><img src="../img/howto_skinmask.jpg" alt="衣装のテクスチャ編集画面の左上にある肌マスクのタブ" loading="lazy"><figcaption>衣装のテクスチャ編集画面。左上の赤い枠が「肌マスク」のタブです（VRoid Studio 2.3.0 の画面）。</figcaption></figure></li>
+<li>レイヤーの「デフォルト画像」を押して選びます。最初は選ばれておらず、押すまで肌の図が出ません。目のアイコンは押しません（非表示にすると、肌が全部消えます）。</li>
+<li>ブラシを黒にして、服の下に隠れている肌を塗ります。黒く塗った所の肌が消えます。</li>
+<li>消しすぎた所は、白で塗ると戻ります。肌マスクは衣装ごとに別々なので、戻すときは、消した服の側の肌マスクを開きます。</li>
+<li>保存して編集画面を閉じます。その後、腕や脚を動かしたポーズでも、すき間が見えないか確かめます。</li></ol>
+<p>塗るのは、服に完全に隠れる所だけにします。袖口・襟・裾のふちは少し内側で止めると、動いたときに穴が見えにくくなります。</p>
+<h2>重ね着・コート・スカートの貫通</h2>
+<p>服どうしの貫通は、次の順で試します。</p><ol>
+<li>見えない下の服を「なし」にします。長いコートの外へスカートが突き出すときは、まずこれを試します。「なし」は一覧の先頭にある点線の丸です（文字は出ません）。<figure><img src="../img/skin_result_skirt.jpg" alt="コートの外へ下のスカートが突き出した状態と、スカートをなしにした状態の比較" loading="lazy"><figcaption>左: コートの外へ下のスカートが出た例。右: ボトムスを「なし」（一覧の先頭の点線の丸）にした後（VRoid Studio 2.3.0 の画面）。</figcaption></figure></li>
+<li>外側の服に「全体を膨らませる」のパラメータがあれば、少し大きくします。シャツ・カーディガン・ロングコートなどにあります。確かめたTシャツとパーカーにはありませんでした。</li>
+<li>内側の服の丈や袖を短くします。</li></ol>
+<h2>うまくいかないとき</h2><ul>
+<li><b>「肌マスク」が見つからない</b>: 体型の編集画面ではなく、衣装のテクスチャ編集画面にあります。</li>
+<li><b>袖や丈を短くしたら、腕や脚が消えた</b>: 元の長い服に合わせて肌が消えたままです。見える所を肌マスクで白く塗ります。<figure><img src="../img/skin_result_sleeve.jpg" alt="袖を短くする前の腕と、短くした後に袖と腕の間がすき間になった例" loading="lazy"><figcaption>長い袖に合わせて肌を消した後、袖を短くした例。消した所がすき間になります（VRoid Studio 2.3.0 の画面）。</figcaption></figure></li>
+<li><b>肌が全部消えた</b>: 肌マスクの「デフォルト画像」が非表示になっています。目のアイコンで表示に戻します。</li>
+<li><b>髪が服や肩に貫通する</b>: 肌マスクでは直りません。髪の形か、服の膨らみを変えます。</li></ul>
+<h2>服の柄を替えたいとき</h2><div class="note"><p style="margin-top:0">長袖ワンピースの柄のテクスチャです。貫通を直す素材ではなく、形を整えた服の柄を替えるためのものです。無料版は2柄、有料版は16柄です。</p><p style="margin-bottom:0"><a href="https://geppaku-works.booth.pm/items/9446067?utm_source=site&utm_medium=referral&utm_content=howto_skinmask"><b>無料版をダウンロード</b></a>　／　<a href="https://geppaku-works.booth.pm/items/9446025?utm_source=site&utm_medium=referral&utm_content=howto_skinmask">有料版を見る</a></p></div>
+<h2>確かめた環境</h2>
+<p>VRoid Studio 2.3.0 の画面で確認し、2.18.1 でも、項目の並びと名前が同じことを確かめました。2.18.1 では、黒で消えて白で戻ることを画像の読み込みで確かめており、ブラシで塗る操作と、長いコートからスカートが突き出す例は試していません。肌マスクが衣装ごとに別々なことと、「デフォルト画像」を押すまで肌の図が出ないことは、2.18.1 で確かめました。項目の名前はバージョンで変わることがあります。</p>
+<h2>ほかの使い方</h2><ul><li><a href="tights.html">VRoid Studio でタイツを透けさせる方法（デニール別の不透明度つき）</a></li><li><a href="skin.html">VRoid Studio で肌にタトゥーや柄を重ねる方法（元の肌を消さない手順）</a></li><li><a href="hair.html">VRoid Studio の髪に天使の輪のつやを入れる方法（ベースとハイライト）</a></li></ul>
+<footer>© 月白工房 / Geppaku Works — VRoid は pixiv Inc. の商標です。このページは個人制作の解説で、ピクシブ株式会社とは関係ありません。文章の作成にAIを使っています。</footer>
+</div>
+</body>
+</html>
