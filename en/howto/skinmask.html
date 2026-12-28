@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to fix skin clipping through clothes in VRoid Studio (Skin Mask) | Geppaku Works</title>
+<meta name="description" content="Skin poking through clothes in VRoid Studio? Hide it with the Skin Mask. Also covers skirts poking through long coats and arms that disappear after shortening a sleeve.">
+<link rel="canonical" href="https://geppaku-works.github.io/en/howto/skinmask.html">
+<link rel="alternate" hreflang="ja" href="https://geppaku-works.github.io/howto/skinmask.html">
+<link rel="alternate" hreflang="en" href="https://geppaku-works.github.io/en/howto/skinmask.html">
+<link rel="alternate" hreflang="x-default" href="https://geppaku-works.github.io/en/howto/skinmask.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Geppaku Works">
+<meta property="og:title" content="How to fix skin clipping through clothes in VRoid Studio (Skin Mask)">
+<meta property="og:description" content="Skin poking through clothes in VRoid Studio? Hide it with the Skin Mask. Also covers skirts poking through long coats and arms that disappear after shortening a sleeve.">
+<meta property="og:url" content="https://geppaku-works.github.io/en/howto/skinmask.html">
+<meta property="og:image" content="https://geppaku-works.github.io/img/skin_result_mask_en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to fix skin clipping through clothes in VRoid Studio (Skin Mask)", "description": "Skin poking through clothes in VRoid Studio? Hide it with the Skin Mask. Also covers skirts poking through long coats and arms that disappear after shortening a sleeve.", "inLanguage": "en", "mainEntityOfPage": "https://geppaku-works.github.io/en/howto/skinmask.html", "author": {"@type": "Organization", "name": "Geppaku Works", "url": "https://geppaku-works.github.io/"}, "datePublished": "2026-12-29"}</script>
+<style>
+:root{--bg:#f7f6f2;--fg:#23232a;--sub:#6b6b75;--card:#fff;--line:#e4e2dc;--acc:#4a5a8a}
+@media (prefers-color-scheme:dark){:root{--bg:#16171c;--fg:#ecebe6;--sub:#a3a3ad;--card:#1f2027;--line:#30313a;--acc:#9fb0e6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header{padding:48px 0 24px}h1{margin:0;font-size:2rem;letter-spacing:.08em}header p{color:var(--sub);margin:.5em 0 0}
+h2{font-size:1.2rem;margin:40px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card img{width:100%;height:auto;border-radius:6px;margin-bottom:10px;display:block}
+figure{margin:0 0 18px}figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}figcaption{color:var(--sub);font-size:.85rem;margin-top:4px}
+.card h3{margin:0 0 4px;font-size:1rem}.card p{margin:0 0 10px;color:var(--sub);font-size:.9rem}
+.card a{color:var(--acc);font-weight:600;text-decoration:none;margin-right:14px;font-size:.9rem}.card a:hover{text-decoration:underline}
+ol li{margin:.3em 0}footer{color:var(--sub);font-size:.85rem;padding:40px 0}
+.note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+</style>
+<style>.wrap{max-width:760px}h1{font-size:1.5rem;letter-spacing:.02em;line-height:1.5}h2{font-size:1.15rem}a{color:var(--acc)}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}li{margin:.5em 0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}</style>
+</head>
+<body>
+<div class="wrap">
+<header><p style="margin:0"><a href="../index.html">Geppaku Works</a> / How to / <a href="../../howto/skinmask.html" lang="ja" hreflang="ja">日本語</a></p>
+<h1>How to fix skin clipping through clothes in VRoid Studio (Skin Mask)</h1></header>
+<figure><img src="../../img/skin_result_mask_en.jpg" alt="Skin showing through the shoulder of a VRoid outfit, and the same outfit after hiding the skin with the skin mask"><figcaption>Left: skin shows through the shoulder. Right: the same outfit after hiding the skin underneath (VRoid Studio 2.3.0).</figcaption></figure>
+<p><b>Short answer: if skin is poking through, hide the covered skin with the <b>Skin Mask</b> of that outfit item. If another garment is poking through, the skin mask will not help. Remove that garment or change the shape of the clothes.</b></p>
+<h2>First, check what is poking through</h2>
+<table><tr><th>What you see</th><th>Fix</th></tr>
+<tr><td>Skin (arms, shoulders, stomach, legs)</td><td>Hide it with the skin mask</td></tr>
+<tr><td>A garment underneath (such as a skirt under a coat)</td><td>Remove the inner garment, or change the shape of the clothes</td></tr></table>
+<h2>How to use the skin mask</h2><ol>
+<li>In the <b>Outfit</b> tab, select the item the skin is poking through, for example in <b>Tops</b>.</li>
+<li>Click <b>Edit Texture</b>, then switch to the <b>Skin Mask</b> tab at the top left.<figure><img src="../../img/howto_skinmask_en.jpg" alt="The Skin Mask tab at the top left of the outfit texture editor" loading="lazy"><figcaption>The <b>Skin Mask</b> tab, marked in red (VRoid Studio 2.18.1).</figcaption></figure></li>
+<li>Under <b>Layers</b>, click the <b>Default Design</b> layer to select it. The skin layout does not appear until you do. Do not click its eye icon: hiding this layer makes all the skin disappear.</li>
+<li>Set the brush to black and paint the skin that is covered by the clothes. Skin painted black is hidden.</li>
+<li>If you hide too much, paint it white to bring it back. Each outfit item has its own skin mask, so open the mask of the item you painted.</li>
+<li>Save and close the editor. Then try poses that move the arms and legs, and check that no gaps are visible.</li></ol>
+<p>Only paint skin that is fully covered. If you stop slightly inside the cuffs, collar and hem, gaps are less likely to show when the model moves.</p>
+<h2>When clothes poke through other clothes</h2>
+<p>Try these in order.</p><ol>
+<li>Remove the garment you cannot see. If a skirt pokes through a long coat, start here: open <b>Bottoms</b> and choose the dotted circle at the top of the list. It has no label.<figure><img src="../../img/skin_result_skirt_en.jpg" alt="A skirt poking through a long coat, and the same coat with the skirt removed" loading="lazy"><figcaption>Left: a skirt pokes through the coat. Right: after removing the skirt (VRoid Studio 2.3.0).</figcaption></figure></li>
+<li>If the outer garment has a slider that inflates the whole garment, raise it a little. Shirts, cardigans and long coats have one. The T-shirt and the hoodie we checked do not.</li>
+<li>Shorten the hem or sleeves of the inner garment.</li></ol>
+<h2>Troubleshooting</h2><ul>
+<li><b>You cannot find the skin mask:</b> it is in the texture editor of an outfit item, not in the <b>Body</b> tab.</li>
+<li><b>An arm or leg disappeared after you shortened a sleeve or hem:</b> the skin is still hidden to match the longer garment. Paint the visible part white in the skin mask.<figure><img src="../../img/skin_result_sleeve_en.jpg" alt="An arm before shortening the sleeve, and a gap between the sleeve and the arm afterwards" loading="lazy"><figcaption>The skin was hidden for a long sleeve, then the sleeve was shortened. The hidden part leaves a gap (VRoid Studio 2.3.0).</figcaption></figure></li>
+<li><b>All the skin disappeared:</b> the <b>Default Design</b> layer of the skin mask is hidden. Turn it back on with the eye icon.</li>
+<li><b>Hair pokes through clothes or shoulders:</b> the skin mask does not affect hair. Change the shape of the hair or the clothes.</li></ul>
+<h2>Want to change the pattern of the clothes?</h2><div class="note"><p style="margin-top:0">Pattern textures for the “Dress (Long Sleeve)” template. They do not fix clipping; they change the look of an outfit once its shape is right. The free version has 2 patterns, gingham and polka dots, and the full version has 16.</p><p style="margin-bottom:0"><a href="https://geppaku-works.booth.pm/items/9446067?utm_source=site&utm_medium=referral&utm_content=en_howto_skinmask"><b>Download the free version</b></a> / <a href="https://geppaku-works.booth.pm/items/9446025?utm_source=site&utm_medium=referral&utm_content=en_howto_skinmask">See the paid full version</a> (on BOOTH)</p></div>
+<h2>Tested with</h2>
+<p>The steps were checked in VRoid Studio 2.3.0 for Windows. In 2.18.1 we checked the menu names and that black hides the skin and white brings it back, using loaded images rather than the brush. Names may differ in other versions.</p>
+<h2>More how-to pages</h2><ul><li><a href="tights.html">How to make sheer tights in VRoid Studio (with opacity values by denier)</a></li><li><a href="skin.html">How to add a tattoo to a VRoid Studio model (without erasing the skin)</a></li><li><a href="hair.html">How to add an angel ring highlight to VRoid Studio hair (base and highlight textures)</a></li></ul>
+<footer>© 月白工房 / Geppaku Works. VRoid is a trademark of pixiv Inc. This is an independent site and is not affiliated with pixiv. The text on this page was written with AI assistance.</footer>
+</div>
+</body>
+</html>
